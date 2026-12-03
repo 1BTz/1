@@ -13,6 +13,7 @@
     --frame: #3d3a35;                       /* ブロックの枠 */
     --future-line: rgba(36, 33, 31, 0.22);
     --accent: #427660;                      /* 唐草風呂敷の深い緑 */
+    --accent-over: #5a8c75;
     --now-line: #a9e0c2;                    /* いまの位置を示す線(グラフの緑を明るくした色) */
     --broke-ink: #427660;                   /* 30日を突き破った後の数字の色 */
 
@@ -103,7 +104,7 @@
     background: none;
     overflow: visible;
   }
-  .blk.over > i { border-radius: 8px; }
+  .blk.over > i { border-radius: 8px; background: var(--accent-over); }
 
   .stats {
     display: flex; flex-direction: column; justify-content: flex-start;
